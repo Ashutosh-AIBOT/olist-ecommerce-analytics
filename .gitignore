@@ -1,7 +1,6 @@
 
 __pycache__/
 *.pyc
-.env
 *.csv
 *.xlsx
 .ipynb_checkpoints/
@@ -34,7 +33,6 @@ __pycache__/
 *.pyo
 .ipynb_checkpoints/
 venv/
-.env
 *.pkl
 
 # ===========================
@@ -65,7 +63,6 @@ __pycache__/
 *.pyo
 .ipynb_checkpoints/
 venv/
-.env
 *.pkl
 
 # ===========================
@@ -73,3 +70,9 @@ venv/
 # ===========================
 .DS_Store
 *.log
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
